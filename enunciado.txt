@@ -1,0 +1,24 @@
+Dada vuestra base de datos de Redis y una de Mysql, crear una base de datos igual en vuestro Laboratorio de AWS, es decir DynamoDB y RDS.
+
+Debéis crear un script para gestionar la base de datos de DynamoDB, debe hacer lo siguiente:
+Crear Las tablas correspondientes con sus índices
+Crear al menos 3 tablas: Una sin indice local ni global. Otra con un Índice Local. Otra con un Índice Global.
+Crear tres registros en cada tabla
+Obtener un registro de cada tabla
+Actualizar un registro de cada tabla
+Eliminar un registro de cada tabla 
+Obtener todos los registros de cada tabla 
+Obtener una conjunto de registros de un filtrado de cada tabla usando el scan. En la global utilizar el índice global para ello.
+Realizar una eliminación condicional de cada tabla. En la global utilizar el índice global para ello.
+Obtener un conjunto de datos a través de varios filtros aplicado en cada tabla.
+Utilizar PartiQL statement en cada tabla 
+Debéis crear un script para gestionar la base de datos de RDS:
+Crear Base de datos
+Crear tablas
+Realizar 3 consultas.
+
+Debe existir un archivo de python que ejecute todas las funcionalidades y explique claramente que función se va a ejecutar y lo que hace, con el resultado obtenido. Debe diferenciarse bien cada funcionalidad. Y no debe dar error.
+
+Por último quiero un script que obtenga información de la base de datos de DynamoDB con filtros y de la base de datos RDS con filtros y cree un archivo JSON único uniendo la  información de las dos bases de datos.
+
+Debe entregarse el enlace a git con el código resultante
