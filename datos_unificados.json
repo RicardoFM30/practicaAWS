@@ -43,63 +43,63 @@
         "clases": [
             {
                 "id": 1,
-                "id_profesor": 3,
-                "materia": "Ciencias",
-                "horario": "13:00 - 18:00"
+                "id_profesor": 4,
+                "materia": "Historia",
+                "horario": "17:00 - 17:00"
             },
             {
                 "id": 2,
-                "id_profesor": 5,
-                "materia": "Matemáticas",
-                "horario": "8:00 - 17:00"
+                "id_profesor": 4,
+                "materia": "Ciencias",
+                "horario": "9:00 - 11:00"
             },
             {
                 "id": 3,
-                "id_profesor": 4,
-                "materia": "Ciencias",
-                "horario": "16:00 - 15:00"
+                "id_profesor": 3,
+                "materia": "Matemáticas",
+                "horario": "15:00 - 13:00"
             },
             {
                 "id": 4,
-                "id_profesor": 4,
-                "materia": "Matemáticas",
-                "horario": "12:00 - 18:00"
+                "id_profesor": 2,
+                "materia": "Inglés",
+                "horario": "8:00 - 12:00"
             },
             {
                 "id": 5,
                 "id_profesor": 1,
                 "materia": "Historia",
-                "horario": "9:00 - 17:00"
+                "horario": "15:00 - 18:00"
             },
             {
                 "id": 6,
-                "id_profesor": 5,
-                "materia": "Inglés",
-                "horario": "9:00 - 14:00"
+                "id_profesor": 1,
+                "materia": "Ciencias",
+                "horario": "9:00 - 13:00"
             },
             {
                 "id": 7,
-                "id_profesor": 2,
-                "materia": "Lengua",
-                "horario": "11:00 - 13:00"
+                "id_profesor": 1,
+                "materia": "Ciencias",
+                "horario": "9:00 - 17:00"
             },
             {
                 "id": 8,
-                "id_profesor": 1,
+                "id_profesor": 3,
                 "materia": "Ciencias",
-                "horario": "17:00 - 9:00"
+                "horario": "15:00 - 10:00"
             },
             {
                 "id": 9,
-                "id_profesor": 5,
-                "materia": "Inglés",
-                "horario": "12:00 - 14:00"
+                "id_profesor": 1,
+                "materia": "Lengua",
+                "horario": "13:00 - 16:00"
             },
             {
                 "id": 10,
-                "id_profesor": 4,
-                "materia": "Matemáticas",
-                "horario": "10:00 - 12:00"
+                "id_profesor": 3,
+                "materia": "Historia",
+                "horario": "17:00 - 9:00"
             }
         ],
         "resultados": [
@@ -107,91 +107,91 @@
                 "id": 5,
                 "id_examen": 1,
                 "id_estudiante": "e5",
-                "nota": 4.3
+                "nota": 8.9
             },
             {
                 "id": 25,
                 "id_examen": 2,
                 "id_estudiante": "e5",
-                "nota": 1.6
+                "nota": 4.5
             },
             {
                 "id": 45,
                 "id_examen": 3,
                 "id_estudiante": "e5",
-                "nota": 4.5
+                "nota": 5.6
             },
             {
                 "id": 65,
                 "id_examen": 4,
                 "id_estudiante": "e5",
-                "nota": 8.5
+                "nota": 3.2
             },
             {
                 "id": 85,
                 "id_examen": 5,
                 "id_estudiante": "e5",
-                "nota": 1.4
+                "nota": 3.9
             },
             {
                 "id": 105,
                 "id_examen": 6,
                 "id_estudiante": "e5",
-                "nota": 9.3
+                "nota": 8.0
             },
             {
                 "id": 125,
                 "id_examen": 7,
                 "id_estudiante": "e5",
-                "nota": 8.1
+                "nota": 4.3
             },
             {
                 "id": 145,
                 "id_examen": 8,
                 "id_estudiante": "e5",
-                "nota": 4.0
+                "nota": 5.8
             },
             {
                 "id": 165,
                 "id_examen": 9,
                 "id_estudiante": "e5",
-                "nota": 1.5
+                "nota": 5.2
             },
             {
                 "id": 185,
                 "id_examen": 10,
                 "id_estudiante": "e5",
-                "nota": 8.9
+                "nota": 3.5
             },
             {
                 "id": 205,
                 "id_examen": 11,
                 "id_estudiante": "e5",
-                "nota": 8.2
+                "nota": 4.4
             },
             {
                 "id": 225,
                 "id_examen": 12,
                 "id_estudiante": "e5",
-                "nota": 4.9
+                "nota": 3.9
             },
             {
                 "id": 245,
                 "id_examen": 13,
                 "id_estudiante": "e5",
-                "nota": 6.2
+                "nota": 4.0
             },
             {
                 "id": 265,
                 "id_examen": 14,
                 "id_estudiante": "e5",
-                "nota": 8.0
+                "nota": 9.0
             },
             {
                 "id": 285,
                 "id_examen": 15,
                 "id_estudiante": "e5",
-                "nota": 4.7
+                "nota": 1.6
             }
         ]
     },
@@ -234,63 +234,63 @@
         "clases": [
             {
                 "id": 1,
-                "id_profesor": 3,
-                "materia": "Ciencias",
-                "horario": "13:00 - 18:00"
+                "id_profesor": 4,
+                "materia": "Historia",
+                "horario": "17:00 - 17:00"
             },
             {
                 "id": 2,
-                "id_profesor": 5,
-                "materia": "Matemáticas",
-                "horario": "8:00 - 17:00"
+                "id_profesor": 4,
+                "materia": "Ciencias",
+                "horario": "9:00 - 11:00"
             },
             {
                 "id": 3,
-                "id_profesor": 4,
-                "materia": "Ciencias",
-                "horario": "16:00 - 15:00"
+                "id_profesor": 3,
+                "materia": "Matemáticas",
+                "horario": "15:00 - 13:00"
             },
             {
                 "id": 4,
-                "id_profesor": 4,
-                "materia": "Matemáticas",
-                "horario": "12:00 - 18:00"
+                "id_profesor": 2,
+                "materia": "Inglés",
+                "horario": "8:00 - 12:00"
             },
             {
                 "id": 5,
                 "id_profesor": 1,
                 "materia": "Historia",
-                "horario": "9:00 - 17:00"
+                "horario": "15:00 - 18:00"
             },
             {
                 "id": 6,
-                "id_profesor": 5,
-                "materia": "Inglés",
-                "horario": "9:00 - 14:00"
+                "id_profesor": 1,
+                "materia": "Ciencias",
+                "horario": "9:00 - 13:00"
             },
             {
                 "id": 7,
-                "id_profesor": 2,
-                "materia": "Lengua",
-                "horario": "11:00 - 13:00"
+                "id_profesor": 1,
+                "materia": "Ciencias",
+                "horario": "9:00 - 17:00"
             },
             {
                 "id": 8,
-                "id_profesor": 1,
+                "id_profesor": 3,
                 "materia": "Ciencias",
-                "horario": "17:00 - 9:00"
+                "horario": "15:00 - 10:00"
             },
             {
                 "id": 9,
-                "id_profesor": 5,
-                "materia": "Inglés",
-                "horario": "12:00 - 14:00"
+                "id_profesor": 1,
+                "materia": "Lengua",
+                "horario": "13:00 - 16:00"
             },
             {
                 "id": 10,
-                "id_profesor": 4,
-                "materia": "Matemáticas",
-                "horario": "10:00 - 12:00"
+                "id_profesor": 3,
+                "materia": "Historia",
+                "horario": "17:00 - 9:00"
             }
         ],
         "resultados": [
@@ -298,91 +298,91 @@
                 "id": 4,
                 "id_examen": 1,
                 "id_estudiante": "e4",
-                "nota": 1.5
+                "nota": 4.8
             },
             {
                 "id": 24,
                 "id_examen": 2,
                 "id_estudiante": "e4",
-                "nota": 5.6
+                "nota": 1.9
             },
             {
                 "id": 44,
                 "id_examen": 3,
                 "id_estudiante": "e4",
-                "nota": 3.4
+                "nota": 1.8
             },
             {
                 "id": 64,
                 "id_examen": 4,
                 "id_estudiante": "e4",
-                "nota": 4.0
+                "nota": 7.0
             },
             {
                 "id": 84,
                 "id_examen": 5,
                 "id_estudiante": "e4",
-                "nota": 3.7
+                "nota": 6.1
             },
             {
                 "id": 104,
                 "id_examen": 6,
                 "id_estudiante": "e4",
-                "nota": 4.6
+                "nota": 2.8
             },
             {
                 "id": 124,
                 "id_examen": 7,
                 "id_estudiante": "e4",
-                "nota": 6.5
+                "nota": 7.6
             },
             {
                 "id": 144,
                 "id_examen": 8,
                 "id_estudiante": "e4",
-                "nota": 6.2
+                "nota": 9.9
             },
             {
                 "id": 164,
                 "id_examen": 9,
                 "id_estudiante": "e4",
-                "nota": 8.7
+                "nota": 8.3
             },
             {
                 "id": 184,
                 "id_examen": 10,
                 "id_estudiante": "e4",
-                "nota": 1.9
+                "nota": 9.9
             },
             {
                 "id": 204,
                 "id_examen": 11,
                 "id_estudiante": "e4",
-                "nota": 2.9
+                "nota": 2.1
             },
             {
                 "id": 224,
                 "id_examen": 12,
                 "id_estudiante": "e4",
-                "nota": 2.8
+                "nota": 5.8
             },
             {
                 "id": 244,
                 "id_examen": 13,
                 "id_estudiante": "e4",
-                "nota": 7.8
+                "nota": 6.1
             },
             {
                 "id": 264,
                 "id_examen": 14,
                 "id_estudiante": "e4",
-                "nota": 3.5
+                "nota": 9.7
             },
             {
                 "id": 284,
                 "id_examen": 15,
                 "id_estudiante": "e4",
-                "nota": 6.6
+                "nota": 4.0
             }
         ]
     }

@@ -8,7 +8,7 @@ load_dotenv()
 # -------------------------------
 # PARAMETROS DE CONFIGURACION
 # -------------------------------
-DB_INSTANCE_ID = os.getenv("DB_INSTANCE_ID")
+DB_INSTANCE_ID = os.getenv("DB_NAME")
 DB_INSTANCE_CLASS = "db.t4g.micro"
 DB_ENGINE = "mariadb"
 DB_ALLOCATED_STORAGE = 20
